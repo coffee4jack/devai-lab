@@ -2,7 +2,7 @@ import React, { useState, useRef, useEffect } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
 
-const DEFAULT_URL = "http://localhost:11434";
+const DEFAULT_URL = ""; // mismo servidor, via Nginx
 const DEFAULT_MODEL = "qwen2.5-coder:1.5b";
 
 function Main() {
@@ -279,7 +279,7 @@ function Main() {
               value={url}
               onChange={e => setUrl(e.target.value)}
               className="w-full bg-[#090b10] border border-white/10 rounded-lg p-3 text-sm outline-none focus:border-blue-500"
-              placeholder="http://localhost:11434"
+              placeholder="Automático (este servidor)"
             />
           </div>
 
